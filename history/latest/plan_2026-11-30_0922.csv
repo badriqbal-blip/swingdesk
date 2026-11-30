@@ -1,0 +1,2 @@
+market,ticker,name,setup,conviction,entry,stop,stop_pct,t1,t2,units,pos_native,currency,aed,pct_capital,risk_aed,hold_days,order,why,live_price
+uae,PARKIN.AE,PARKIN COMPANY PJSC AED0.02,Momentum continuation,75.9768404325623,6.679999828338623,6.370588490471135,4.631906374531166,7.1441168351398545,7.608233841941086,305.0,2037.39994764328,AED,2037.39994764328,10.1869997382164,94.37045804958373,15,"Buy at market, half size; add after a 2–3 day pause",momentum leader; strong trend structure,6.679999828338623
