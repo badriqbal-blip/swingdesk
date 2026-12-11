@@ -1,2 +1,0 @@
-market,ticker,name,setup,conviction,entry,stop,stop_pct,t1,t2,units,pos_native,currency,aed,pct_capital,risk_aed,hold_days,order,why,live_price
-uae,PARKIN.AE,PARKIN COMPANY PJSC AED0.02,Pullback in uptrend,72.94965153145996,6.548450841498963,6.342254588964542,3.1487791162409056,6.857745220300595,7.167039599102226,311.0,2036.5682117061774,AED,2036.5682117061774,10.182841058530887,64.127034538205,15,Limit buy 6.548 (or market if it reclaims the 21-EMA),strong trend structure; favourable entry timing; volatility compression; distribution in volume,6.650000095367432
