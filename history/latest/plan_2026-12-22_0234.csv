@@ -1,0 +1,2 @@
+market,ticker,name,setup,conviction,entry,stop,stop_pct,t1,t2,units,pos_native,currency,aed,pct_capital,risk_aed,hold_days,order,why,live_price
+uae,DU.AE,EMIRATE INTEGRATED TELECOM AED1,Momentum continuation,70.8844878265832,15.22,14.408305878029694,5.333075702827245,16.437541182955464,17.65508236591092,89.0,1354.5800000000002,AED,1354.5800000000002,6.772900000000002,72.24077685535731,15,"Buy at market, half size; add after a 2–3 day pause",momentum leader; strong trend structure; volume accumulation,15.22
