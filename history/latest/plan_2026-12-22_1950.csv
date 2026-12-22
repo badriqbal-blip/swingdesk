@@ -1,0 +1,2 @@
+market,ticker,name,setup,conviction,entry,stop,stop_pct,t1,t2,units,pos_native,currency,aed,pct_capital,risk_aed,hold_days,order,why,live_price
+uae,EMIRATESNBD.AE,EMIRATES NBD BANK PJSC AED1,Pullback in uptrend,69.70573332169836,36.39125411245122,34.67627178295925,4.712622225638536,38.96372760668918,41.536201100927144,37.0,1346.4764021606952,AED,1346.4764021606952,6.732382010803477,63.454346191203044,15,Limit buy 36.39 (or market if it reclaims the 21-EMA),momentum leader; favourable entry timing; distribution in volume; positive news flow,36.81999969482422
